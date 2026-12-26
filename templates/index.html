@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fruit Freshness Checker</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main>
+    <h1>Is your fruit still good?</h1>
+    <p>Upload a clear photo of one fruit on a plain background.</p>
+    <label class="drop">Choose a photo
+      <input type="file" id="file" accept="image/*">
+    </label>
+    <img id="preview" alt="Your fruit" hidden>
+    <button id="scan" disabled>Check freshness</button>
+    <section id="result" aria-live="polite"></section>
+    <h2>Recent scans</h2>
+    <ul id="history"></ul>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

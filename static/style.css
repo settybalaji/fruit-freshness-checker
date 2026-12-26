@@ -1,0 +1,13 @@
+:root { --leaf: #1f5c3a; --mango: #ffc23d; --bad: #a3263a; --bg: #eef6e9; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: #16261c; font: 17px/1.5 "Trebuchet MS", sans-serif; }
+main { max-width: 34rem; margin: auto; padding: 2rem 1rem; }
+h1 { font-size: 2.4rem; line-height: 1.1; color: var(--leaf); }
+.drop { display: block; padding: 1.5rem; border: 2px dashed var(--leaf); border-radius: 12px; background: #fff; }
+.drop input { display: block; margin-top: .5rem; max-width: 100%; }
+img { width: 100%; margin-top: 1rem; border-radius: 12px; }
+button { width: 100%; margin-top: 1rem; padding: .9rem; border: 0; border-radius: 40px; background: var(--mango); font: bold 1.1rem inherit; cursor: pointer; }
+button:disabled { opacity: .5; cursor: default; }
+.card { margin-top: 1rem; padding: 1rem; background: #fff; border-left: 10px solid var(--leaf); }
+.card.bad { border-color: var(--bad); }
+.tips { white-space: pre-line; }
